@@ -100,5 +100,7 @@ Live gallery: https://metinciris.github.io/galeri/
 
 - [**Dermal nöronal tümör**](https://metinciris.github.io/gallery-047/) - Dermis yerleşimli nöronal özellikte tümör
 
+- [**Küçük hücreli akciğer karsinomu**](https://metinciris.github.io/gallery-048/) - Küçük hücreli akciğer karsinomu. Rezeksiyonda görünüm küçük biyopsilerden oldukça farklıdır.
+
 ---
-Updated automatically on 2026-08-31 15:10:56.
+Updated automatically on 2026-11-28 17:23:44.
