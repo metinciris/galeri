@@ -102,5 +102,9 @@ Live gallery: https://metinciris.github.io/galeri/
 
 - [**Küçük hücreli akciğer karsinomu**](https://metinciris.github.io/gallery-048/) - Küçük hücreli akciğer karsinomu. Rezeksiyonda görünüm küçük biyopsilerden oldukça farklıdır.
 
+- [**Papiller tümör meytastazı - 1**](https://metinciris.github.io/gallery-049/) - Böbrek tümörü nedeniyle daha önce opreasyon geçirmiş.
+
+- [**Papiller tümör meytastazı - 1**](https://metinciris.github.io/gallery-050/) - Böbrek tümörü nedeniyle daha önce opreasyon geçirmiş.
+
 ---
-Updated automatically on 2026-11-28 17:23:44.
+Updated automatically on 2026-12-01 11:24:03.
