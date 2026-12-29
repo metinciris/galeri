@@ -108,5 +108,7 @@ Live gallery: https://metinciris.github.io/galeri/
 
 - [**Radiküler kist**](https://metinciris.github.io/gallery-051/) - Diş kökü kistik lezyon. Ön tanı radiküler kist
 
+- [**şilöz kist**](https://metinciris.github.io/gallery-052/) - Kolesterol yarıkları içeren kistik lezyon, mezenterik kist ile uyumlu. Mezenterik şilöz kistlerde yoğun kolesterol yarıkları ve dilate lenfatik kanallar tarif edilmiştir.
+
 ---
-Updated automatically on 2026-12-29 15:04:36.
+Updated automatically on 2026-12-29 17:49:08.
