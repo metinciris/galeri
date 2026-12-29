@@ -106,5 +106,7 @@ Live gallery: https://metinciris.github.io/galeri/
 
 - [**Papiller tümör metastazı - 1**](https://metinciris.github.io/gallery-050/) - Böbrek tümörü nedeniyle daha önce opreasyon geçirmiş.
 
+- [**Radiküler kist**](https://metinciris.github.io/gallery-051/) - Diş kökü kistik lezyon. Ön tanı radiküler kist
+
 ---
-Updated automatically on 2026-12-01 11:24:03.
+Updated automatically on 2026-12-29 15:04:36.
