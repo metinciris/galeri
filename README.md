@@ -110,5 +110,7 @@ Live gallery: https://metinciris.github.io/galeri/
 
 - [**şilöz kist**](https://metinciris.github.io/gallery-052/) - Kolesterol yarıkları içeren kistik lezyon, mezenterik kist ile uyumlu. Mezenterik şilöz kistlerde yoğun kolesterol yarıkları ve dilate lenfatik kanallar tarif edilmiştir.
 
+- [**Aktinomiçes endometriti**](https://metinciris.github.io/gallery-053/) - Sülfür granülleri içeren aktinomiçes endometriti. RIA kullanmı var.
+
 ---
-Updated automatically on 2026-12-29 17:49:08.
+Updated automatically on 2026-12-29 18:51:45.
